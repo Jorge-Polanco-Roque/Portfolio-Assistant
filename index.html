@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="es" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Asistente Inteligente de Portafolios</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+      :root[data-theme="dark"] {
+        --color-bg-primary: #0D1117;
+        --color-bg-secondary: #161B22;
+        --color-accent: #2F81F7;
+        --color-text-primary: #C9D1D9;
+        --color-text-subtle: #8B949E;
+        --color-border: #30363D;
+        --color-success: #2DA44E;
+        --color-danger: #F85149;
+      }
+      :root[data-theme="light"] {
+        --color-bg-primary: #ffffff;
+        --color-bg-secondary: #f0f2f5;
+        --color-accent: #1877f2;
+        --color-text-primary: #1c1e21;
+        --color-text-subtle: #65676b;
+        --color-border: #d2d5db;
+        --color-success: #1b8748;
+        --color-danger: #d93025;
+      }
+      :root[data-theme="neon-sunset"] {
+        --color-bg-primary: #12011a;
+        --color-bg-secondary: #200d2d;
+        --color-accent: #ff45c2;
+        --color-text-primary: #f0e6f6;
+        --color-text-subtle: #a476c2;
+        --color-border: #4a216d;
+        --color-success: #00f5d4;
+        --color-danger: #ff2a6d;
+      }
+    </style>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              'brand-primary': 'var(--color-bg-primary)',
+              'brand-secondary': 'var(--color-bg-secondary)',
+              'brand-accent': 'var(--color-accent)',
+              'brand-text': 'var(--color-text-primary)',
+              'brand-subtle': 'var(--color-text-subtle)',
+              'brand-border': 'var(--color-border)',
+              'brand-success': 'var(--color-success)',
+              'brand-danger': 'var(--color-danger)',
+            },
+            keyframes: {
+              'fade-in': {
+                '0%': { opacity: '0' },
+                '100%': { opacity: '1' },
+              },
+            },
+            animation: {
+              'fade-in': 'fade-in 0.5s ease-in-out',
+            }
+          }
+        }
+      }
+    </script>
+  <script type="importmap">
+{
+  "imports": {
+    "react-dom/": "https://esm.sh/react-dom@^19.1.1/",
+    "recharts": "https://esm.sh/recharts@^3.1.0",
+    "react/": "https://esm.sh/react@^19.1.1/",
+    "react": "https://esm.sh/react@^19.1.1",
+    "react-markdown": "https://esm.sh/react-markdown@^10.1.0",
+    "@google/genai": "https://esm.sh/@google/genai@^1.12.0"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+  <body class="bg-brand-primary text-brand-text transition-colors duration-300">
+    <div id="root"></div>
+    <script type="module" src="/index.tsx"></script>
+  </body>
+</html>

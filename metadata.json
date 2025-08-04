@@ -1,0 +1,5 @@
+{
+  "name": "Asistente Inteligente de Portafolios",
+  "description": "Una aplicación web que utiliza IA para construir, analizar y optimizar portafolios de inversión personalizados utilizando datos financieros y visualizaciones interactivas.",
+  "requestFramePermissions": []
+}
